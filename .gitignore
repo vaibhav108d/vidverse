@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env.*
+package-lock.json
+public/temp/
+.DS_Store
+*.log
+dist/
+coverage/
+npm-debug.log*
